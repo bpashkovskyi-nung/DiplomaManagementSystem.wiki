@@ -67,4 +67,4 @@
 
 ---
 
-*Наступні сторінки: [Керівник](User-Manual/Supervisor), [Завідувач кафедри](User-Manual/Department-Head).*
+*Наступні сторінки: [Керівник](Supervisor), [Завідувач кафедри](Department-Head).*
