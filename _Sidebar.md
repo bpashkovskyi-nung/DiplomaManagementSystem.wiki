@@ -12,6 +12,8 @@
 - [Рецензент](Reviewer)
 - [Нормоконтроль](Formatting-Review)
 - [Антиплагіат](Anti-Plagiarism)
+- [Адмін: ролі сесії та склад ЕК](Admin-Session-Roles)
+- [Адмін: ліміти викладачів](Admin-Workload-Limits)
 
 ### Roadmap
 - [Огляд](Roadmap)
