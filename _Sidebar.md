@@ -12,6 +12,7 @@
 - [Рецензент](Reviewer)
 - [Нормоконтроль](Formatting-Review)
 - [Антиплагіат](Anti-Plagiarism)
+- [Звіт прогресу (викладач)](Employee-Progress-Report)
 - [Адмін: ролі сесії та склад ЕК](Admin-Session-Roles)
 - [Адмін: ліміти викладачів](Admin-Workload-Limits)
 
